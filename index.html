@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Multi-Step Registration Form</title>
+
+<meta name="description"
+      content="Responsive multi-step registration form with validation, progress bar, autosave and summary page.">
+
+<meta name="robots"
+      content="index, follow">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
+
+<main class="w-full max-w-2xl bg-white rounded-xl shadow-lg p-8">
+
+    <h1 class="text-3xl font-bold text-center mb-6">
+        Multi-Step Registration Form
+    </h1>
+
+    <!-- Progress Bar -->
+
+    <div class="w-full bg-gray-200 rounded-full h-3 mb-8">
+
+        <div
+            id="progressBar"
+            class="bg-green-500 h-3 rounded-full transition-all duration-500"
+            style="width:25%">
+        </div>
+
+    </div>
+
+    <!-- STEP 1 -->
+
+    <section
+        class="step"
+        id="step1">
+
+        <h2 class="text-xl font-semibold mb-4">
+            Personal Information
+        </h2>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Full Name"
+            class="w-full border p-3 rounded mb-4">
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Email Address"
+            class="w-full border p-3 rounded">
+
+    </section>
+
+    <!-- STEP 2 -->
+
+    <section
+        class="step hidden"
+        id="step2">
+
+        <h2 class="text-xl font-semibold mb-4">
+            Contact Information
+        </h2>
+
+        <input
+            type="tel"
+            id="phone"
+            placeholder="Phone Number"
+            class="w-full border p-3 rounded mb-4">
+
+        <input
+            type="text"
+            id="city"
+            placeholder="City"
+            class="w-full border p-3 rounded">
+
+    </section>
+
+    <!-- STEP 3 -->
+
+    <section
+        class="step hidden"
+        id="step3">
+
+        <h2 class="text-xl font-semibold mb-4">
+            Account Details
+        </h2>
+
+        <input
+            type="text"
+            id="username"
+            placeholder="Username"
+            class="w-full border p-3 rounded mb-4">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            class="w-full border p-3 rounded">
+
+    </section>
+
+    <!-- STEP 4 SUMMARY -->
+
+    <section
+        class="step hidden"
+        id="step4">
+
+        <h2 class="text-xl font-semibold mb-4">
+            Review Information
+        </h2>
+
+        <div
+            id="summary"
+            class="bg-gray-100 p-4 rounded">
+        </div>
+
+    </section>
+
+    <!-- Buttons -->
+
+    <div class="flex justify-between mt-8">
+
+        <button
+            id="prevBtn"
+            class="bg-gray-500 text-white px-6 py-2 rounded hidden">
+
+            Previous
+
+        </button>
+
+        <button
+            id="nextBtn"
+            class="bg-green-600 text-white px-6 py-2 rounded">
+
+            Next
+
+        </button>
+
+    </div>
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
